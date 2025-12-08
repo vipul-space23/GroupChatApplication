@@ -1,25 +1,34 @@
-# Real-Time Desktop Chat Application
+# **💬 Real-Time Desktop Chat Application**
 
-Simple client-server desktop chat built in Java. Supports multiple clients, real-time two-way messaging, and a clean WhatsApp-style interface using Java Swing.
+Simple client-server desktop chat built in Java. Supports multiple clients, real-time messaging, and a clean WhatsApp-style interface using Java Swing.
 
-## Quick description
+---
 
-A lightweight desktop chat system with a central server that routes messages to connected clients. Designed to be easy to run and extend — good for learning sockets, threading and Swing GUI.
+## **📝 Quick Description**
 
-## Features
+A lightweight desktop chat system with a central server that routes messages to all connected clients. Easy to run, simple to extend, and great for learning sockets, threading, and Swing GUI.
 
-* Real-time messaging between multiple clients and the server
-* Multi-client handling using Java sockets and threads
-* Simple WhatsApp-style UI built with Java Swing
-* Clean message flow and graceful client connect/disconnect handling
+---
 
-## Tech stack
+## **✨ Features**
 
-* Java
-* Java Swing (UI)
-* Socket programming (TCP)
+* ⚡ Real-time messaging between multiple clients
+* 👥 Multi-client handling using Java sockets and threads
+* 💻 WhatsApp-style UI built with Java Swing
+* 🔌 Smooth connect/disconnect handling
+* 🧵 Multithreaded server for message broadcasting
 
-## Folder structure (suggested)
+---
+
+## **🛠 Tech Stack**
+
+* ☕ Java
+* 🎨 Java Swing (UI)
+* 🔗 Socket Programming (TCP)
+
+---
+
+## **📂 Suggested Folder Structure**
 
 ```
 /src
@@ -35,35 +44,35 @@ A lightweight desktop chat system with a central server that routes messages to 
 README.md
 ```
 
-## How to run (compile and run with command line)
+---
 
-1. Open terminal and navigate to project root.
-2. Compile all `.java` files:
+## **▶️ How to Run (Command Line)**
+
+### **1. Compile the project**
 
 ```bash
 javac -d out src/server/*.java src/client/*.java
 ```
 
-3. Start the server (default port 5000):
+### **2. Start the server (default port 5000)**
 
 ```bash
 java -cp out server.ChatServer 5000
 ```
 
-4. Start each client in a new terminal:
+### **3. Start each client in a new terminal**
 
 ```bash
 java -cp out client.ChatClient localhost 5000
 ```
 
-5. Enter a username in the client window and start chatting.
+### **4. Enter username & start chatting 🎉**
 
-If you prefer an IDE, import the project into NetBeans or IntelliJ, set `server.ChatServer` and `client.ChatClient` run configurations and run similarly.
+---
 
+## **🖼 Screenshots**
 
-## Screenshots
-
-(Place these image files in the repository root so GitHub will preview them)
+*(Place these images in root of GitHub repo so they display correctly)*
 
 ```markdown
 ![Home Screen](Homescreen.png)
@@ -72,18 +81,30 @@ If you prefer an IDE, import the project into NetBeans or IntelliJ, set `server.
 ![Multiple Clients](multiple-clients.png)
 ```
 
-## Command line arguments
+---
 
-* `server.ChatServer [port]` — start server on given port (default 5000)
-* `client.ChatClient [server-host] [port]` — connect to server (default `localhost 5000`)
+## **💡 Command Line Arguments**
 
-## Notes on implementation ideas (what to check or extend)
+| Command                           | Meaning                         |
+| --------------------------------- | ------------------------------- |
+| `server.ChatServer [port]`        | Start server on a specific port |
+| `client.ChatClient [host] [port]` | Connect to server               |
 
-* Server uses a thread per client and keeps a list of client output streams to broadcast messages.
-* Consider adding message delivery ack, private messaging, or simple persistence later.
-* For production style improvements, switch to nonblocking IO (NIO) and add authentication.
+---
 
-## Minimal example snippet (server accept loop)
+## **🧠 Implementation Notes**
+
+* Server uses **threads per client** and keeps a list of output streams for broadcasting.
+* Can extend with:
+
+  * 🔐 Login/authentication
+  * 📁 Chat saving
+  * 💬 Private messaging
+  * 🌐 Non-blocking NIO for performance
+
+---
+
+## **📌 Minimal Server Snippet**
 
 ```java
 ServerSocket server = new ServerSocket(port);
@@ -93,7 +114,4 @@ while (true) {
 }
 ```
 
-## Contribution
-
-Feel free to fork, raise issues, or open PRs. If you add features, update README screenshots and usage.
 
