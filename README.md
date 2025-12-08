@@ -114,4 +114,9 @@ while (true) {
 }
 ```
 
+🤝 Contribution
+
+Feel free to fork the repo, open issues, or submit improvements.
+If you add features, update the README and screenshots.
+
 
